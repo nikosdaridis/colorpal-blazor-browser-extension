@@ -1,0 +1,104 @@
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSans.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+20-7E, U+A0, U+AB, U+BB, U+BF-C0, U+C2, U+C9, U+CE, U+D6, U+DA, U+DC, U+DF-EE, U+F1-F6, U+F8, U+FA, U+FC-FD, U+100-101, U+103, U+105, U+107, U+10C-10D, U+10F-111, U+113, U+117, U+119, U+11B, U+11F, U+12B, U+12E-12F, U+131, U+13C, U+142, U+144, U+146, U+14C-14D, U+151, U+153, U+159, U+15B, U+15E-161, U+165, U+16B, U+16F, U+171, U+173, U+17A, U+17C-17E, U+1A1, U+1B0, U+1CE, U+1D0, U+1D4, U+1DC, U+218-219, U+21B, U+300-304, U+306-30C, U+31B, U+323, U+326-328, U+38C, U+391, U+393-395, U+398-399, U+39B-39D, U+39F-3A1, U+3A3, U+3A6-3A7, U+3AC-3AF, U+3B1-3B5, U+3B7-3C9, U+3CC-3CE, U+408, U+410-412, U+414-418, U+41A, U+41C-427, U+42F-448, U+44A-44C, U+44E-44F, U+451-452, U+454, U+456-458, U+45A, U+902, U+905-909, U+90F, U+911, U+913-917, U+91A-91D, U+91F-928, U+92A-930, U+932-933, U+935-939, U+93C, U+93E-942, U+947-949, U+94B, U+94D, U+964, U+1EA1, U+1EA3, U+1EA5, U+1EAF, U+1EB7, U+1EB9, U+1EBD, U+1EBF, U+1EC3, U+1EC7, U+1ECB, U+1ECD, U+1ED1, U+1ED7, U+1ED9, U+1EDB, U+1EDD, U+1EE3, U+1EE5, U+1EED, U+1EEF, U+1EF1, U+200C-200D, U+2019, U+201C, U+201E, U+2026, U+202F, U+2082, U+2116, U+25CC;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansArabic.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+60C, U+61F, U+621-623, U+625-62A, U+62C-63A, U+641-64B, U+653-655, U+67E, U+686, U+6A9, U+6AF, U+6CC;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansHebrew.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+5D0-5D9, U+5DB-5DE, U+5E0-5E2, U+5E4-5EA;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansBengali.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+981-982, U+985-987, U+989, U+98F, U+993, U+995-997, U+999-99D, U+99F, U+9A1-9A2, U+9A4-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC, U+9BE-9BF, U+9C1, U+9C7, U+9CB, U+9CD;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansGujarati.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+A82, U+A85-A87, U+A89, U+A8F, U+A91, U+A95, U+A97-A98, U+A9A-A9D, U+A9F, U+AA1, U+AA3-AA8, U+AAA-AAE, U+AB0, U+AB2-AB3, U+AB5-AB9, U+ABE-AC2, U+AC5, U+AC7, U+AC9, U+ACB, U+ACD;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansTamil.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+B83, U+B85-B87, U+B89, U+B90, U+B92, U+B95, U+B99-B9A, U+B9F, U+BA3-BA4, U+BA8-BAA, U+BAE-BB5, U+BBE-BC1, U+BC6-BC8, U+BCA, U+BCD;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansTelugu.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+C02, U+C05-C07, U+C0E, U+C10, U+C12, U+C15, U+C17, U+C1A-C1C, U+C1F, U+C21, U+C24-C26, U+C28, U+C2A-C30, U+C32, U+C35, U+C37-C39, U+C3E-C42, U+C46-C48, U+C4A-C4D, U+C56;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansKannada.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+C82, U+C85-C88, U+C8E, U+C90, U+C95, U+C97, U+C9A-C9B, U+C9F, U+CA1-CA6, U+CA8, U+CAA-CB0, U+CB2-CB3, U+CB5, U+CB7-CB9, U+CBE-CC2, U+CC6-CC8, U+CCA-CCD, U+CD5-CD6;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansMalayalam.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+D02, U+D06-D07, U+D0E, U+D10, U+D12, U+D15, U+D17, U+D19-D1A, U+D1E-D1F, U+D21, U+D23-D24, U+D28, U+D2A-D35, U+D37-D39, U+D3E-D41, U+D46-D48, U+D4B, U+D4D, U+D57, U+D7A-D7E;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansThai.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+E01-E02, U+E04, U+E07-E0B, U+E14-E1A, U+E1E-E23, U+E25, U+E27, U+E29-E2B, U+E2D, U+E30-E37, U+E39, U+E40-E44, U+E47-E49, U+E4C-E4D;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansEthiopic.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+1201, U+1208-1209, U+120B-120E, U+1218-1219, U+121B, U+121D-121E, U+1228, U+122A-122B, U+122D-122E, U+1230, U+1233, U+1235, U+1240-1241, U+1245-1246, U+124B, U+1260, U+1262, U+1265, U+1270, U+1273, U+1275, U+127D, U+1293, U+1295, U+1299, U+129B, U+12A0, U+12A5, U+12A8, U+12AB, U+12AE, U+12C8, U+12CD, U+12DB, U+12DD, U+12E8, U+12EB, U+12ED, U+12F0-12F3, U+12F5, U+1300, U+1303, U+1308, U+130B, U+1320-1321, U+1323, U+1325, U+1328, U+133D, U+1348, U+134B, U+134D, U+1362-1363;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../Fonts/NotoSansKR.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+2161, U+AC00, U+AC04, U+AC80, U+ACA0, U+ACBD, U+AD6D, U+AE30, U+AE4C, U+B098, U+B294, U+B2C8, U+B2E4, U+B2E8, U+B2F9, U+B370, U+B3C4, U+B3D9, U+B41C, U+B429, U+B450, U+B4A4, U+B4DC, U+B4E0, U+B85C, U+B978, U+B984, U+B9C8, U+BA74, U+BAA8, U+BCC0, U+BCF5, U+C0AC-C0AD, U+C0C1, U+C0C9, U+C11C, U+C120, U+C124, U+C170, U+C218, U+C21C, U+C2A4, U+C2B5, U+C2DC, U+C55E, U+C5B4, U+C5B8, U+C5D0, U+C640, U+C694, U+C6A9, U+C6B4, U+C6C0, U+C6F9, U+C740, U+C744, U+C74C, U+C774, U+C790, U+C7A5, U+C800, U+C815, U+C81C, U+C8FC, U+C904, U+C911, U+CC3E, U+CD94, U+CF54, U+D0DD, U+D130, U+D14C, U+D2B8, U+D2F4, U+D3C9, U+D3EC, U+D45C, U+D544, U+D558, U+D55C, U+D574, U+D788;
+}
+
+@font-face {
+    font-family: "Noto Sans JP";
+    src: url("../Fonts/NotoSansJP.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+3F, U+3001-3002, U+3042, U+3044, U+304B, U+304F, U+3051, U+3055, U+3057, U+3059, U+305F-3060, U+3063-3064, U+3066-3068, U+306A-306B, U+306E-306F, U+3078-3079, U+307B, U+307E, U+3082, U+3084, U+3089-308B, U+3092, U+3099-309A, U+30A3-30A4, U+30A6-30A7, U+30AB, U+30AF, U+30B3, U+30B5-30B7, U+30B9, U+30BF-30C0, U+30C6, U+30C8-30C9, U+30D2, U+30D4-30D6, U+30DB, U+30DD, U+30E2, U+30E6, U+30E9, U+30EB, U+30ED, U+30F3, U+30FC, U+4E2D, U+4FA1, U+4FDD, U+5148, U+5165, U+524A, U+52A0, U+52D5, U+53D6, U+540D, U+5B58, U+5B9A, U+5F8C, U+623B, U+629E, U+6570, U+65E5, U+672C, U+6C17, U+793A, U+79FB, U+81EA, U+8272, U+884C, U+8868, U+898B, U+8A00, U+8A2D, U+8A55, U+8A9E, U+8FFD, U+9078, U+9664, U+982D, U+9ED2, U+FF1F;
+}
+
+@font-face {
+    font-family: "Noto Sans SC";
+    src: url("../Fonts/NotoSansSC.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+28-29, U+2C, U+3F, U+3002, U+4E0B, U+4E0E, U+4E2D, U+4E3A-4E3B, U+4EBA, U+4ED6, U+4EE3, U+4EE5, U+4F53, U+4FDD, U+5176-5177, U+518D, U+5206, U+5220, U+5230, U+5236, U+524D, U+52A0, U+52A8-52A9, U+53D6, U+53EA, U+540D-540E, U+5417, U+5438, U+5546, U+559C, U+56DE, U+5728, U+590D, U+5B58, U+5C31, U+5DE5, U+5DF2, U+5E2E, U+5E8F, U+5E94, U+5E97, U+5FEB, U+60A8, U+6240, U+627E, U+6570, U+6574, U+6587, U+663E, U+6709, U+6B22, U+6BCF, U+6D45, U+6DF1, U+6DFB, U+6EE4, U+7528, U+7684, U+7801, U+793A, U+79F0, U+7AD9, U+7B80, U+7BA1, U+7F51, U+7F6E, U+80FD, U+81EA, U+8272, U+884C, U+8981, U+8A00, U+8BBE, U+8BC4, U+8BED, U+8BF4, U+8C03, U+8F7D, U+8FD4, U+9009, U+901F, U+955C, U+9664, U+9700, U+987A, U+9898, U+989C, U+9ED1, U+FF08-FF09, U+FF0C, U+FF1F;
+}
+
+@font-face {
+    font-family: "Noto Sans TC";
+    src: url("../Fonts/NotoSansTC.woff2") format("woff2");
+    font-weight: 400 700;
+    unicode-range: U+28-29, U+2C, U+3F, U+3002, U+4E0A-4E0B, U+4E0D, U+4E2D, U+4E3B, U+4EBA, U+4ED6, U+5132, U+5176-5177, U+5206, U+5217, U+522A, U+5230, U+524D, U+52A0, U+52A9, U+52D5, U+53D6, U+53EA, U+540D, U+5546, U+559C, U+55CE, U+56DE, U+5728, U+5B58, U+5B9A, U+5C31, U+5DE5, U+5DF2, U+5E6B, U+5E8F, U+5E97, U+5F0F, U+5F8C, U+61C9, U+6240, U+627E, U+6574, U+6578, U+6587, U+6642, U+6709, U+6B61, U+6BCF, U+6DF1, U+6DFA, U+6EF4, U+6FFE, U+70BA, U+73FE, U+7528, U+7684, U+78BC, U+793A, U+7A0B, U+7A31, U+7AD9, U+7BA1, U+7DB2, U+7DDA, U+7E41, U+80FD, U+81EA, U+8207, U+8272, U+82B1, U+88FD, U+8907, U+8981, U+8A00, U+8A2D, U+8A55, U+8A9E, U+8ABF, U+8F09, U+8FD4, U+9078, U+93E1, U+9593, U+9664, U+9806, U+984C, U+984F, U+986F, U+9AD4, U+9ED1, U+9EDE, U+FF08-FF09, U+FF0C, U+FF1F;
+}

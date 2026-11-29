@@ -281,7 +281,7 @@ async function downloadPng(savedColors: string[], colorsPerLine: number, showCol
     }
 
     async function drawColors(): Promise<HTMLCanvasElement> {
-        const fontFamily = "Poppins, sans-serif";
+        const fontFamily = "\"Noto Sans\", sans-serif";
         const lineHeightRatio = 1.5;
         const nameFontSizeThresholds: [number, number][] = [[33, 10], [30, 11], [25, 12], [20, 13], [15, 15], [10, 16]];
         const defaultNameFontSize = 18;
@@ -332,7 +332,9 @@ async function downloadPng(savedColors: string[], colorsPerLine: number, showCol
                 const nameFontSize = nameFontSizeThresholds.find(([threshold]) => name.length > threshold)?.[1] ?? defaultNameFontSize;
                 const nameLineHeight = nameFontSize * lineHeightRatio;
 
-                context.font = `${nameFontSize}px ${fontFamily}`;
+                const nameFont = `${nameFontSize}px ${fontFamily}`;
+                await document.fonts.load(nameFont, name);
+                context.font = nameFont;
                 context.textAlign = "center";
                 fillLine(name, cardCenter, cardTop + codesLineTop - codesMarginTop - nameLineHeight, nameLineHeight);
             }

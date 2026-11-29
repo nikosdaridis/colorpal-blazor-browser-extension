@@ -1,19 +1,25 @@
 @import "tailwindcss";
+@import "./fonts.css";
 
 @layer base {
-    @font-face {
-        font-family: Poppins;
-        src: url("Poppins-Regular.ttf") format("truetype");
-        font-weight: normal;
-        font-style: normal;
-    }
-
     * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
         user-select: none;
-        font-family: "Poppins", sans-serif;
+        font-family: "Noto Sans", sans-serif;
+    }
+
+    :lang(ja) {
+        font-family: "Noto Sans", "Noto Sans JP", sans-serif;
+    }
+
+    :lang(zh-CN) {
+        font-family: "Noto Sans", "Noto Sans SC", sans-serif;
+    }
+
+    :lang(zh-TW) {
+        font-family: "Noto Sans", "Noto Sans TC", sans-serif;
     }
 }
 

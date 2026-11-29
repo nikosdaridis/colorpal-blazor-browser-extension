@@ -60,6 +60,7 @@
 		<ItemGroup>
 			<FilesToRemove Include="$(PublishDir)wwwroot\ColorPal.styles.css" />
 			<FilesToRemove Include="$(PublishDir)wwwroot\CSS\app.css*" />
+			<FilesToRemove Include="$(PublishDir)wwwroot\CSS\fonts.css" />
 			<FilesToRemove Include="$(PublishDir)wwwroot\JavaScript\uglify.js" />
 			<FilesToRemove Include="$(PublishDir)wwwroot\framework\blazor.webassembly.js.map" />
 		</ItemGroup>
