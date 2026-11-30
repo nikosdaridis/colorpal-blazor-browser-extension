@@ -55,7 +55,7 @@ Requires the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0) an
 The names live in `ColorPal/wwwroot/Data/colorNamesStep4.dat`. To rebuild that file from the latest [color-name-list](https://github.com/meodai/color-names), run:
 
 ```sh
-dotnet run --project Helpers/ColorNamesBinaryMap/ColorNamesBinaryMap.csproj -- --step 4 --source https://unpkg.com/color-name-list/dist/colornames.json --out ColorPal/wwwroot/Data
+dotnet run --project Helpers/ColorNameGrid/ColorNameGrid.csproj -- --step 4 --source https://unpkg.com/color-name-list/dist/colornames.json --out ColorPal/wwwroot/Data
 ```
 
 `--step` is the RGB precision from 1 to 255, and the extension loads step 4. Leave out any argument and the helper asks for it.

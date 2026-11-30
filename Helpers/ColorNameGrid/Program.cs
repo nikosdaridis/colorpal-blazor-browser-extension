@@ -4,14 +4,14 @@ using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace ColorNamesBinaryMap;
+namespace ColorNameGrid;
 
 sealed class Program
 {
     /*
-     * This application creates a binary map linking RGB values to their nearest color names
+     * This application creates a grid linking RGB values to their nearest color names
      * RGB values are rounded to a configurable precision step to improve performance
-     * The map, built from online JSON data, stores the closest color name of each rounded RGB value as an index into a table of names for O(1) lookup
+     * The grid, built from online JSON data, stores the closest color name of each rounded RGB value as an index into a table of names for O(1) lookup
      */
 
     private const string STEP_ARGUMENT = "--step";
@@ -36,7 +36,7 @@ sealed class Program
             string outputDirectory = Path.GetFullPath(GetArgumentOrPrompt(argumentsMap, OUT_ARGUMENT, "Enter output folder", GetDefaultOutputDirectory()));
             string outputFilePath = Path.Combine(outputDirectory, $"colorNamesStep{step}.dat");
 
-            Console.WriteLine($"⏳ Generating colors map with step = {step}...");
+            Console.WriteLine($"⏳ Generating color name grid with step = {step}...");
             Console.WriteLine($"📂 Output Path: {outputFilePath}");
             Console.WriteLine(step switch
             {
@@ -47,12 +47,12 @@ sealed class Program
             });
 
             Stopwatch stopwatch = Stopwatch.StartNew();
-            ColorNamesBinaryMap colorNamesBinaryMap = new();
+            ColorNameGridGenerator colorNameGridGenerator = new();
 
-            string jsonData = await colorNamesBinaryMap.FetchJsonFromUriAsync(inputUri);
-            List<ColorName> colorNames = ColorNamesBinaryMap.ParseColorData(jsonData);
-            string[] closestNames = ColorNamesBinaryMap.GenerateRoundedColorMap(colorNames, step);
-            int serializedBytes = await ColorNamesBinaryMap.SaveIndexGridAsync(closestNames, step, outputFilePath);
+            string jsonData = await colorNameGridGenerator.FetchJsonFromUriAsync(inputUri);
+            List<NamedColor> namedColors = ColorNameGridGenerator.ParseColorData(jsonData);
+            string[] closestNames = ColorNameGridGenerator.FindClosestNamePerCell(namedColors, step);
+            int serializedBytes = await ColorNameGridGenerator.SaveIndexGridAsync(closestNames, step, outputFilePath);
 
             stopwatch.Stop();
             Console.WriteLine($"\n👍 Done in {stopwatch.Elapsed.TotalSeconds:F2} seconds!");
@@ -126,7 +126,7 @@ sealed class Program
     }
 }
 
-public readonly record struct ColorName
+public readonly record struct NamedColor
 {
     public string? Name { get; init; }
 
@@ -142,7 +142,7 @@ public readonly record struct ColorRGB
     public byte B { get; init; }
 }
 
-public sealed class ColorNamesBinaryMap()
+public sealed class ColorNameGridGenerator()
 {
     private const int HEADER_BYTES = 8;
     private const int LEVEL_COUNT_OFFSET = 2;
@@ -178,11 +178,11 @@ public sealed class ColorNamesBinaryMap()
     /// <summary>
     /// Parses JSON data to list of Color Names and RGB values
     /// </summary>
-    public static List<ColorName> ParseColorData(string json)
+    public static List<NamedColor> ParseColorData(string json)
     {
         List<InputModel> inputColors = JsonSerializer.Deserialize<List<InputModel>>(json) ?? [];
 
-        return [.. inputColors.Select(inputColor => new ColorName
+        return [.. inputColors.Select(inputColor => new NamedColor
         {
             Name = inputColor.Name,
             RGB = HexToRgb(inputColor.Hex)
@@ -207,9 +207,9 @@ public sealed class ColorNamesBinaryMap()
     }
 
     /// <summary>
-    /// Generates map of unique rounded colors and their closest named color
+    /// Finds the closest color name for each grid cell
     /// </summary>
-    public static string[] GenerateRoundedColorMap(List<ColorName> colorNames, int step)
+    public static string[] FindClosestNamePerCell(List<NamedColor> namedColors, int step)
     {
         int[] channelLevels = GetChannelLevels(step);
         int levelCount = channelLevels.Length;
@@ -226,7 +226,7 @@ public sealed class ColorNamesBinaryMap()
                 B = (byte)channelLevels[cell % levelCount]
             };
 
-            if (FindClosestColorEuclideanDistance(roundedColor, colorNames) is not ColorName { Name: string closestName })
+            if (FindClosestColorEuclideanDistance(roundedColor, namedColors) is not NamedColor { Name: string closestName })
             {
                 throw new InvalidOperationException($"No named color was found for {roundedColor}.");
             }
@@ -248,17 +248,17 @@ public sealed class ColorNamesBinaryMap()
         return closestNames;
 
         // Finds the closest named color to the given RGB using Euclidean distance
-        ColorName? FindClosestColorEuclideanDistance(ColorRGB colorRGB, List<ColorName> colorNames)
+        NamedColor? FindClosestColorEuclideanDistance(ColorRGB colorRGB, List<NamedColor> namedColors)
         {
-            ColorName? closestNamedColor = null;
+            NamedColor? closestNamedColor = null;
             double highestSimilarity = double.MinValue;
 
-            foreach (ColorName colorName in colorNames)
+            foreach (NamedColor namedColor in namedColors)
             {
-                double similarity = CalculateSimilarity(colorRGB, colorName.RGB);
+                double similarity = CalculateSimilarity(colorRGB, namedColor.RGB);
                 if (similarity > highestSimilarity)
                 {
-                    closestNamedColor = colorName;
+                    closestNamedColor = namedColor;
                     highestSimilarity = similarity;
 
                     if (highestSimilarity == 100)
