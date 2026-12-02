@@ -64,4 +64,4 @@ dotnet run --project Helpers/ColorNameGrid/ColorNameGrid.csproj -- --step 4 --so
 
 ## 📄 License
 
-[MIT](LICENSE.md)
+[AGPL-3.0](LICENSE)
