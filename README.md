@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://chromewebstore.google.com/detail/colorpal-color-picker-eye/mbnpegpimodgjmlbfhkkdgbcfjmgpoad"><img alt="ColorPal logo" src="images/Logo.png" width="100"></a>
   <h1>ColorPal</h1>
-  <p>Browser extension to pick colors from the screen, make tints and shades and download your palette!</p>
+  <p>A color picker and eyedropper for Chrome: pick any color on your screen, see its name and copy its code.</p>
   <p>Built with <a href="https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor">Blazor</a>, <a href="https://www.typescriptlang.org">TypeScript</a> and <a href="https://tailwindcss.com">Tailwind CSS</a>. Up to <a href="https://github.com/nikosdaridis/colorpal-blazor-browser-extension/tree/1.3.7">v1.3.7</a> it was built with TypeScript, HTML and CSS.</p>
   <a href="https://chromewebstore.google.com/detail/colorpal-color-picker-eye/mbnpegpimodgjmlbfhkkdgbcfjmgpoad">
     <picture>
@@ -9,6 +9,7 @@
       <img height="70" src="https://i.imgur.com/oGxig2F.png" alt="Available in the Chrome Web Store">
     </picture>
   </a>
+  <video src="https://github.com/user-attachments/assets/a70a3195-9aed-4425-b0aa-b78bae0999fe" controls muted></video>
   <p>
     <img alt="Saved colors" height="280" src="images/Screenshot1.jpg">
     <img alt="Color picker" height="280" src="images/Screenshot2.jpg">
@@ -16,8 +17,6 @@
     <img alt="Settings" height="280" src="images/Screenshot4.jpg">
   </p>
 </div>
-
-https://github.com/user-attachments/assets/adee6407-0131-4465-9e7b-02c7f15240f2
 
 ## ✨ Features
 
@@ -27,6 +26,7 @@ https://github.com/user-attachments/assets/adee6407-0131-4465-9e7b-02c7f15240f2
 - Save colors to a palette, rearrange them and download the palette as PNG or CSV
 - Get tints and shades of any color
 - Light and Dark themes
+- Use it in 53 languages: it follows Chrome's language, or pick one in Settings
 
 ## 🛠 Development
 
