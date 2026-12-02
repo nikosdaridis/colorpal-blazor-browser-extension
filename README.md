@@ -17,6 +17,8 @@
   </p>
 </div>
 
+https://github.com/user-attachments/assets/adee6407-0131-4465-9e7b-02c7f15240f2
+
 ## ✨ Features
 
 - Pick any color on your screen with the eyedropper, or choose one with the color picker
